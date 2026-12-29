@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T20:38:30.324Z",
+  "generated": "2026-12-29T20:48:50.899Z",
   "count": 27,
   "categories": [
     "estructuras",
@@ -174,6 +174,16 @@
         {
           "type": "image",
           "caption": {
+            "es": "Cestas hondas; la grande es tukano, río Tiquié",
+            "en": "Deep baskets; the large one is Tukano, Tiquié river",
+            "ptbr": "Cestos fundos; o grande é tukano, rio Tiquié"
+          },
+          "source": "Koch-Grünberg, T. (1910). Zwei Jahre unter den Indianern, tomo II. Stuttgart: Strecker & Schröder, p. 222.",
+          "src": "https://cauchoyselva.github.io/wauro-assets/media/KG1910_cestas_hondas.jpg"
+        },
+        {
+          "type": "image",
+          "caption": {
             "es": "Cestas planas, ríos Içana y Vaupés",
             "en": "Flat baskets, Içana and Vaupés rivers",
             "ptbr": "Cestos rasos, rios Içana e Uaupés"
@@ -214,18 +224,7 @@
       "bibliografia": "Koch-Grünberg, T. (1923). Zwei Jahre bei den Indianern Nordwest-Brasiliens. Stuttgart: Strecker und Schröder, pp. 39-40, 343.",
       "model": "https://cauchoyselva.github.io/wauro-assets/models/SM_CanoaChicha.glb",
       "thumb": "https://cauchoyselva.github.io/wauro-assets/thumbs/T_CanoaChicha.png",
-      "media": [
-        {
-          "type": "image",
-          "caption": {
-            "es": "Estera para tapar la canoa de chicha, Desano",
-            "en": "Mat used to cover the chicha trough, Desano",
-            "ptbr": "Esteira para cobrir o cocho de chicha, Desano"
-          },
-          "source": "Koch-Grünberg, T. (1910). Zwei Jahre unter den Indianern, tomo II. Stuttgart: Strecker & Schröder, p. 223.",
-          "src": "https://cauchoyselva.github.io/wauro-assets/media/KG1910_estera_chicha.jpg"
-        }
-      ],
+      "media": [],
       "umbral": false
     },
     {
@@ -268,16 +267,6 @@
           },
           "source": "Koch-Grünberg, T. (1910). Zwei Jahre unter den Indianern, tomo II. Stuttgart: Strecker & Schröder, p. 230.",
           "src": "https://cauchoyselva.github.io/wauro-assets/media/KG1910_vasijas_dos_asas.jpg"
-        },
-        {
-          "type": "image",
-          "caption": {
-            "es": "Vasija para agua con dibujos, río Vaupés",
-            "en": "Water vessel with designs, Vaupés river",
-            "ptbr": "Vasilha para água com desenhos, rio Uaupés"
-          },
-          "source": "Koch-Grünberg, T. (1910). Zwei Jahre unter den Indianern, tomo II. Stuttgart: Strecker & Schröder, p. 230.",
-          "src": "https://cauchoyselva.github.io/wauro-assets/media/KG1910_vasija_disenos.jpg"
         }
       ],
       "umbral": false
@@ -357,6 +346,16 @@
       "model": "https://cauchoyselva.github.io/wauro-assets/models/SM_Ceramica03.glb",
       "thumb": "https://cauchoyselva.github.io/wauro-assets/thumbs/T_Ceramica03.png",
       "media": [
+        {
+          "type": "image",
+          "caption": {
+            "es": "Olla ancha de dos asas sobre tres soportes, río Vaupés",
+            "en": "Wide two-handled pot on three stands, Vaupés river",
+            "ptbr": "Panela larga de duas asas sobre três suportes, rio Uaupés"
+          },
+          "source": "Koch-Grünberg, T. (1910). Zwei Jahre unter den Indianern, tomo II. Stuttgart: Strecker & Schröder, p. 207.",
+          "src": "https://cauchoyselva.github.io/wauro-assets/media/KG1910_soportes_olla.jpg"
+        },
         {
           "type": "image",
           "caption": {
@@ -978,16 +977,6 @@
           },
           "source": "Koch-Grünberg, T. (1909). Zwei Jahre unter den Indianern, tomo I. Stuttgart: Strecker & Schröder, p. 351.",
           "src": "https://cauchoyselva.github.io/wauro-assets/media/KG1909_corona_plumas_1.jpg"
-        },
-        {
-          "type": "image",
-          "caption": {
-            "es": "Aro de cabeza, río Tiquié",
-            "en": "Head ring, Tiquié river",
-            "ptbr": "Aro de cabeça, rio Tiquié"
-          },
-          "source": "Koch-Grünberg, T. (1909). Zwei Jahre unter den Indianern, tomo I. Stuttgart: Strecker & Schröder, p. 351.",
-          "src": "https://cauchoyselva.github.io/wauro-assets/media/KG1909_corona_plumas_2.jpg"
         }
       ],
       "umbral": false
