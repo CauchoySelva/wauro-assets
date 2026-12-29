@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T20:48:50.899Z",
+  "generated": "2026-12-29T21:18:06.477Z",
   "count": 27,
   "categories": [
     "estructuras",
@@ -137,7 +137,18 @@
       "bibliografia": "Koch-Grünberg, T. (1909). Zwei Jahre unter den Indianern, tomo I. Stuttgart: Strecker & Schröder, p. 296.",
       "model": "https://cauchoyselva.github.io/wauro-assets/models/SM_CajaSagrada.glb",
       "thumb": "https://cauchoyselva.github.io/wauro-assets/thumbs/T_CajaSagrada.png",
-      "media": [],
+      "media": [
+        {
+          "type": "image",
+          "caption": {
+            "es": "Caja de hojas de palma para guardar adornos de plumas, río Vaupés",
+            "en": "Palm-leaf box for keeping feather ornaments, Vaupés river",
+            "ptbr": "Caixa de folhas de palmeira para guardar enfeites de penas, rio Uaupés"
+          },
+          "source": "Koch-Grünberg, T. (1909). Zwei Jahre unter den Indianern, tomo I. Stuttgart: Strecker & Schröder, p. 296.",
+          "src": "https://cauchoyselva.github.io/wauro-assets/media/KG1909_caja_plumas.jpg"
+        }
+      ],
       "umbral": false
     },
     {
@@ -170,28 +181,7 @@
       "bibliografia": "Koch-Grünberg, T. (1923). Zwei Jahre bei den Indianern Nordwest-Brasiliens. Stuttgart: Strecker und Schröder, p. 341. Wallace, A. R. (1853). A Narrative of Travels on the Amazon and Rio Negro. Londres: Reeve, p. 503.",
       "model": "https://cauchoyselva.github.io/wauro-assets/models/SM_Canasto.glb",
       "thumb": "https://cauchoyselva.github.io/wauro-assets/thumbs/T_Canasto.png",
-      "media": [
-        {
-          "type": "image",
-          "caption": {
-            "es": "Cestas hondas; la grande es tukano, río Tiquié",
-            "en": "Deep baskets; the large one is Tukano, Tiquié river",
-            "ptbr": "Cestos fundos; o grande é tukano, rio Tiquié"
-          },
-          "source": "Koch-Grünberg, T. (1910). Zwei Jahre unter den Indianern, tomo II. Stuttgart: Strecker & Schröder, p. 222.",
-          "src": "https://cauchoyselva.github.io/wauro-assets/media/KG1910_cestas_hondas.jpg"
-        },
-        {
-          "type": "image",
-          "caption": {
-            "es": "Cestas planas, ríos Içana y Vaupés",
-            "en": "Flat baskets, Içana and Vaupés rivers",
-            "ptbr": "Cestos rasos, rios Içana e Uaupés"
-          },
-          "source": "Koch-Grünberg, T. (1910). Zwei Jahre unter den Indianern, tomo II. Stuttgart: Strecker & Schröder, p. 217.",
-          "src": "https://cauchoyselva.github.io/wauro-assets/media/KG1910_cestas_planas.jpg"
-        }
-      ],
+      "media": [],
       "umbral": false
     },
     {
