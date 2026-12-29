@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T20:14:12.168Z",
+  "generated": "2026-12-29T20:38:30.324Z",
   "count": 27,
   "categories": [
     "estructuras",
@@ -39,7 +39,18 @@
       "bibliografia": "Koch-Grünberg, T. (1923). Zwei Jahre bei den Indianern Nordwest-Brasiliens. Stuttgart: Strecker und Schröder, pp. 341-343. Wallace, A. R. (1853). A Narrative of Travels on the Amazon and Rio Negro. Londres: Reeve, pp. 491-492.",
       "model": "https://cauchoyselva.github.io/wauro-assets/models/SM_Balay.glb",
       "thumb": "https://cauchoyselva.github.io/wauro-assets/thumbs/T_Balay.png",
-      "media": [],
+      "media": [
+        {
+          "type": "image",
+          "caption": {
+            "es": "Cestas planas, ríos Içana y Vaupés",
+            "en": "Flat baskets, Içana and Vaupés rivers",
+            "ptbr": "Cestos rasos, rios Içana e Uaupés"
+          },
+          "source": "Koch-Grünberg, T. (1910). Zwei Jahre unter den Indianern, tomo II. Stuttgart: Strecker & Schröder, p. 217.",
+          "src": "https://cauchoyselva.github.io/wauro-assets/media/KG1910_cestas_planas.jpg"
+        }
+      ],
       "umbral": false
     },
     {
@@ -72,7 +83,28 @@
       "bibliografia": "Koch-Grünberg, T. (1923). Zwei Jahre bei den Indianern Nordwest-Brasiliens. Stuttgart: Strecker und Schröder, pp. 193-194. Wallace, A. R. (1853). A Narrative of Travels on the Amazon and Rio Negro. Londres: Reeve, p. 492.",
       "model": "https://cauchoyselva.github.io/wauro-assets/models/SM_Banco.glb",
       "thumb": "https://cauchoyselva.github.io/wauro-assets/thumbs/T_Banco.png",
-      "media": [],
+      "media": [
+        {
+          "type": "image",
+          "caption": {
+            "es": "Banco grande, Tuyuka",
+            "en": "Large bench, Tuyuka",
+            "ptbr": "Banco grande, Tuyuka"
+          },
+          "source": "Koch-Grünberg, T. (1909). Zwei Jahre unter den Indianern, tomo I. Stuttgart: Strecker & Schröder, p. 308.",
+          "src": "https://cauchoyselva.github.io/wauro-assets/media/KG1909_banco_grande_tuyuka.jpg"
+        },
+        {
+          "type": "image",
+          "caption": {
+            "es": "Bancos pequeños, Tukano",
+            "en": "Small stools, Tukano",
+            "ptbr": "Bancos pequenos, Tukano"
+          },
+          "source": "Koch-Grünberg, T. (1909). Zwei Jahre unter den Indianern, tomo I. Stuttgart: Strecker & Schröder, p. 308.",
+          "src": "https://cauchoyselva.github.io/wauro-assets/media/KG1909_banco_pequeno_tukano.jpg"
+        }
+      ],
       "umbral": true
     },
     {
@@ -138,7 +170,18 @@
       "bibliografia": "Koch-Grünberg, T. (1923). Zwei Jahre bei den Indianern Nordwest-Brasiliens. Stuttgart: Strecker und Schröder, p. 341. Wallace, A. R. (1853). A Narrative of Travels on the Amazon and Rio Negro. Londres: Reeve, p. 503.",
       "model": "https://cauchoyselva.github.io/wauro-assets/models/SM_Canasto.glb",
       "thumb": "https://cauchoyselva.github.io/wauro-assets/thumbs/T_Canasto.png",
-      "media": [],
+      "media": [
+        {
+          "type": "image",
+          "caption": {
+            "es": "Cestas planas, ríos Içana y Vaupés",
+            "en": "Flat baskets, Içana and Vaupés rivers",
+            "ptbr": "Cestos rasos, rios Içana e Uaupés"
+          },
+          "source": "Koch-Grünberg, T. (1910). Zwei Jahre unter den Indianern, tomo II. Stuttgart: Strecker & Schröder, p. 217.",
+          "src": "https://cauchoyselva.github.io/wauro-assets/media/KG1910_cestas_planas.jpg"
+        }
+      ],
       "umbral": false
     },
     {
@@ -171,7 +214,18 @@
       "bibliografia": "Koch-Grünberg, T. (1923). Zwei Jahre bei den Indianern Nordwest-Brasiliens. Stuttgart: Strecker und Schröder, pp. 39-40, 343.",
       "model": "https://cauchoyselva.github.io/wauro-assets/models/SM_CanoaChicha.glb",
       "thumb": "https://cauchoyselva.github.io/wauro-assets/thumbs/T_CanoaChicha.png",
-      "media": [],
+      "media": [
+        {
+          "type": "image",
+          "caption": {
+            "es": "Estera para tapar la canoa de chicha, Desano",
+            "en": "Mat used to cover the chicha trough, Desano",
+            "ptbr": "Esteira para cobrir o cocho de chicha, Desano"
+          },
+          "source": "Koch-Grünberg, T. (1910). Zwei Jahre unter den Indianern, tomo II. Stuttgart: Strecker & Schröder, p. 223.",
+          "src": "https://cauchoyselva.github.io/wauro-assets/media/KG1910_estera_chicha.jpg"
+        }
+      ],
       "umbral": false
     },
     {
@@ -204,7 +258,28 @@
       "bibliografia": "Koch-Grünberg, T. (1923). Zwei Jahre bei den Indianern Nordwest-Brasiliens. Stuttgart: Strecker und Schröder, pp. 344-346. Wallace, A. R. (1853). A Narrative of Travels on the Amazon and Rio Negro. Londres: Reeve, p. 491.",
       "model": "https://cauchoyselva.github.io/wauro-assets/models/SM_Ceramica01.glb",
       "thumb": "https://cauchoyselva.github.io/wauro-assets/thumbs/T_Ceramica01.png",
-      "media": [],
+      "media": [
+        {
+          "type": "image",
+          "caption": {
+            "es": "Vasijas para agua, río Vaupés",
+            "en": "Water vessels, Vaupés river",
+            "ptbr": "Vasilhas para água, rio Uaupés"
+          },
+          "source": "Koch-Grünberg, T. (1910). Zwei Jahre unter den Indianern, tomo II. Stuttgart: Strecker & Schröder, p. 230.",
+          "src": "https://cauchoyselva.github.io/wauro-assets/media/KG1910_vasijas_dos_asas.jpg"
+        },
+        {
+          "type": "image",
+          "caption": {
+            "es": "Vasija para agua con dibujos, río Vaupés",
+            "en": "Water vessel with designs, Vaupés river",
+            "ptbr": "Vasilha para água com desenhos, rio Uaupés"
+          },
+          "source": "Koch-Grünberg, T. (1910). Zwei Jahre unter den Indianern, tomo II. Stuttgart: Strecker & Schröder, p. 230.",
+          "src": "https://cauchoyselva.github.io/wauro-assets/media/KG1910_vasija_disenos.jpg"
+        }
+      ],
       "umbral": false
     },
     {
@@ -237,7 +312,18 @@
       "bibliografia": "Koch-Grünberg, T. (1923). Zwei Jahre bei den Indianern Nordwest-Brasiliens. Stuttgart: Strecker und Schröder, pp. 344-345. Wallace, A. R. (1853). A Narrative of Travels on the Amazon and Rio Negro. Londres: Reeve, p. 491.",
       "model": "https://cauchoyselva.github.io/wauro-assets/models/SM_Ceramica02.glb",
       "thumb": "https://cauchoyselva.github.io/wauro-assets/thumbs/T_Ceramica02.png",
-      "media": [],
+      "media": [
+        {
+          "type": "image",
+          "caption": {
+            "es": "Vasijas para agua, río Vaupés",
+            "en": "Water vessels, Vaupés river",
+            "ptbr": "Vasilhas para água, rio Uaupés"
+          },
+          "source": "Koch-Grünberg, T. (1910). Zwei Jahre unter den Indianern, tomo II. Stuttgart: Strecker & Schröder, p. 230.",
+          "src": "https://cauchoyselva.github.io/wauro-assets/media/KG1910_vasijas_dos_asas.jpg"
+        }
+      ],
       "umbral": false
     },
     {
@@ -270,7 +356,18 @@
       "bibliografia": "Koch-Grünberg, T. (1923). Zwei Jahre bei den Indianern Nordwest-Brasiliens. Stuttgart: Strecker und Schröder, pp. 344-346. Wallace, A. R. (1853). A Narrative of Travels on the Amazon and Rio Negro. Londres: Reeve, p. 491.",
       "model": "https://cauchoyselva.github.io/wauro-assets/models/SM_Ceramica03.glb",
       "thumb": "https://cauchoyselva.github.io/wauro-assets/thumbs/T_Ceramica03.png",
-      "media": [],
+      "media": [
+        {
+          "type": "image",
+          "caption": {
+            "es": "Ollas de comida, río Içana",
+            "en": "Food pots, Içana river",
+            "ptbr": "Panelas de comida, rio Içana"
+          },
+          "source": "Koch-Grünberg, T. (1910). Zwei Jahre unter den Indianern, tomo II. Stuttgart: Strecker & Schröder, p. 231.",
+          "src": "https://cauchoyselva.github.io/wauro-assets/media/KG1910_ollas_pequenas.jpg"
+        }
+      ],
       "umbral": true
     },
     {
@@ -303,7 +400,18 @@
       "bibliografia": "Koch-Grünberg, T. (1923). Zwei Jahre bei den Indianern Nordwest-Brasiliens. Stuttgart: Strecker und Schröder, pp. 344-346. Wallace, A. R. (1853). A Narrative of Travels on the Amazon and Rio Negro. Londres: Reeve, p. 491.",
       "model": "https://cauchoyselva.github.io/wauro-assets/models/SM_Ceramica04.glb",
       "thumb": "https://cauchoyselva.github.io/wauro-assets/thumbs/T_Ceramica04.png",
-      "media": [],
+      "media": [
+        {
+          "type": "image",
+          "caption": {
+            "es": "Ollas de comida, río Içana",
+            "en": "Food pots, Içana river",
+            "ptbr": "Panelas de comida, rio Içana"
+          },
+          "source": "Koch-Grünberg, T. (1910). Zwei Jahre unter den Indianern, tomo II. Stuttgart: Strecker & Schröder, p. 231.",
+          "src": "https://cauchoyselva.github.io/wauro-assets/media/KG1910_ollas_pequenas.jpg"
+        }
+      ],
       "umbral": false
     },
     {
@@ -336,7 +444,18 @@
       "bibliografia": "Koch-Grünberg, T. (1923). Zwei Jahre bei den Indianern Nordwest-Brasiliens. Stuttgart: Strecker und Schröder, pp. 339-340. Wallace, A. R. (1853). A Narrative of Travels on the Amazon and Rio Negro. Londres: Reeve, p. 491.",
       "model": "https://cauchoyselva.github.io/wauro-assets/models/SM_Hamaca.glb",
       "thumb": "https://cauchoyselva.github.io/wauro-assets/thumbs/T_Hamaca.png",
-      "media": [],
+      "media": [
+        {
+          "type": "image",
+          "caption": {
+            "es": "Hamacas de fibra de palma",
+            "en": "Palm fibre hammocks",
+            "ptbr": "Redes de fibra de palmeira"
+          },
+          "source": "Koch-Grünberg, T. (1910). Zwei Jahre unter den Indianern, tomo II. Stuttgart: Strecker & Schröder, p. 215.",
+          "src": "https://cauchoyselva.github.io/wauro-assets/media/KG1910_hamacas.jpg"
+        }
+      ],
       "umbral": false
     },
     {
@@ -369,7 +488,18 @@
       "bibliografia": "Koch-Grünberg, T. (1923). Zwei Jahre bei den Indianern Nordwest-Brasiliens. Stuttgart: Strecker und Schröder, p. 335.",
       "model": "https://cauchoyselva.github.io/wauro-assets/models/SM_Hoguera.glb",
       "thumb": "https://cauchoyselva.github.io/wauro-assets/thumbs/T_Hoguera.png",
-      "media": [],
+      "media": [
+        {
+          "type": "image",
+          "caption": {
+            "es": "Olla sobre tres soportes de barro, río Vaupés",
+            "en": "Pot on three clay stands, Vaupés river",
+            "ptbr": "Panela sobre três suportes de barro, rio Uaupés"
+          },
+          "source": "Koch-Grünberg, T. (1910). Zwei Jahre unter den Indianern, tomo II. Stuttgart: Strecker & Schröder, p. 207.",
+          "src": "https://cauchoyselva.github.io/wauro-assets/media/KG1910_soportes_olla.jpg"
+        }
+      ],
       "umbral": false
     },
     {
@@ -402,7 +532,18 @@
       "bibliografia": "Koch-Grünberg, T. (1923). Zwei Jahre bei den Indianern Nordwest-Brasiliens. Stuttgart: Strecker und Schröder, p. 335. Wallace, A. R. (1853). A Narrative of Travels on the Amazon and Rio Negro. Londres: Reeve, pp. 276, 503.",
       "model": "https://cauchoyselva.github.io/wauro-assets/models/SM_Horno.glb",
       "thumb": "https://cauchoyselva.github.io/wauro-assets/thumbs/T_Horno.png",
-      "media": [],
+      "media": [
+        {
+          "type": "image",
+          "caption": {
+            "es": "Horno con plancha, río Içana",
+            "en": "Oven with griddle, Içana river",
+            "ptbr": "Forno com chapa, rio Içana"
+          },
+          "source": "Koch-Grünberg, T. (1910). Zwei Jahre unter den Indianern, tomo II. Stuttgart: Strecker & Schröder, p. 207.",
+          "src": "https://cauchoyselva.github.io/wauro-assets/media/KG1910_plancha_casabe.jpg"
+        }
+      ],
       "umbral": true
     },
     {
@@ -435,7 +576,18 @@
       "bibliografia": "Koch-Grünberg, T. (1923). Zwei Jahre bei den Indianern Nordwest-Brasiliens. Stuttgart: Strecker und Schröder, pp. 334-335. Wallace, A. R. (1853). A Narrative of Travels on the Amazon and Rio Negro. Londres: Reeve, pp. 276, 503.",
       "model": "https://cauchoyselva.github.io/wauro-assets/models/SM_Tipiti.glb",
       "thumb": "https://cauchoyselva.github.io/wauro-assets/thumbs/T_Tipiti.png",
-      "media": [],
+      "media": [
+        {
+          "type": "image",
+          "caption": {
+            "es": "Tipitís",
+            "en": "Cassava presses (tipiti)",
+            "ptbr": "Tipitis"
+          },
+          "source": "Koch-Grünberg, T. (1910). Zwei Jahre unter den Indianern, tomo II. Stuttgart: Strecker & Schröder, p. 205.",
+          "src": "https://cauchoyselva.github.io/wauro-assets/media/KG1910_tipiti.jpg"
+        }
+      ],
       "umbral": false
     },
     {
@@ -718,7 +870,18 @@
       "bibliografia": "Koch-Grünberg, T. (1909). Zwei Jahre unter den Indianern, tomo I. Stuttgart: Strecker & Schröder, p. 305.",
       "model": "https://cauchoyselva.github.io/wauro-assets/models/SM_CollarColmillosSemillas.glb",
       "thumb": "https://cauchoyselva.github.io/wauro-assets/thumbs/T_CollarColmillos.png",
-      "media": [],
+      "media": [
+        {
+          "type": "image",
+          "caption": {
+            "es": "Collares de niños con dientes, semillas y piedras, río Vaupés",
+            "en": "Children's necklaces of teeth, seeds and stones, Vaupés river",
+            "ptbr": "Colares de crianças com dentes, sementes e pedras, rio Uaupés"
+          },
+          "source": "Koch-Grünberg, T. (1909). Zwei Jahre unter den Indianern, tomo I. Stuttgart: Strecker & Schröder, p. 305.",
+          "src": "https://cauchoyselva.github.io/wauro-assets/media/KG1909_collares_dientes.jpg"
+        }
+      ],
       "umbral": false
     },
     {
@@ -805,7 +968,28 @@
       "bibliografia": "Koch-Grünberg, T. (1909). Zwei Jahre unter den Indianern, tomo I. Stuttgart: Strecker & Schröder, pp. 292, 351. Wallace, A. R. (1853). A Narrative of Travels on the Amazon and Rio Negro. Londres: Reeve, pp. 281-282.",
       "model": "https://cauchoyselva.github.io/wauro-assets/models/SM_CoronaDiadema.glb",
       "thumb": "https://cauchoyselva.github.io/wauro-assets/thumbs/T_Corona.png",
-      "media": [],
+      "media": [
+        {
+          "type": "image",
+          "caption": {
+            "es": "Aro de cabeza con plumas, río Tiquié",
+            "en": "Head ring with feathers, Tiquié river",
+            "ptbr": "Aro de cabeça com penas, rio Tiquié"
+          },
+          "source": "Koch-Grünberg, T. (1909). Zwei Jahre unter den Indianern, tomo I. Stuttgart: Strecker & Schröder, p. 351.",
+          "src": "https://cauchoyselva.github.io/wauro-assets/media/KG1909_corona_plumas_1.jpg"
+        },
+        {
+          "type": "image",
+          "caption": {
+            "es": "Aro de cabeza, río Tiquié",
+            "en": "Head ring, Tiquié river",
+            "ptbr": "Aro de cabeça, rio Tiquié"
+          },
+          "source": "Koch-Grünberg, T. (1909). Zwei Jahre unter den Indianern, tomo I. Stuttgart: Strecker & Schröder, p. 351.",
+          "src": "https://cauchoyselva.github.io/wauro-assets/media/KG1909_corona_plumas_2.jpg"
+        }
+      ],
       "umbral": false
     },
     {
