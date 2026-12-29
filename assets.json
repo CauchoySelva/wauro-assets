@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T20:01:59.355Z",
+  "generated": "2026-12-29T20:14:12.168Z",
   "count": 27,
   "categories": [
     "estructuras",
@@ -88,9 +88,9 @@
         "ptbr": "Caixa Sagrada"
       },
       "desc": {
-        "es": "<p>La caja sagrada es un recipiente especial destinado a resguardar objetos de gran valor espiritual y ceremonial, protegiendo elementos fundamentales para los rituales tradicionales.</p>",
-        "en": "<p>The sacred box is a special container intended to safeguard objects of great spiritual and ceremonial value, protecting fundamental elements for traditional rituals.</p>",
-        "ptbr": "<p>A caixa sagrada é um recipiente especial destinado a salvaguardar objetos de grande valor espiritual e cerimonial, protegendo elementos fundamentais para rituais tradicionais.</p>"
+        "es": "<p>Caja alargada con tapa, amarrada con cuerdas para poder colgarla. Sirve para guardar y proteger objetos de gran valor espiritual y ceremonial. A comienzos del siglo XX, en el Vaupés se hacían cajas alargadas con hojas de palma o con el corazón liviano del tronco de un árbol.</p>",
+        "en": "<p>A long box with a lid, tied with cords so that it can be hung. It is used to keep and protect objects of great spiritual and ceremonial value. In the early twentieth century, long boxes were made in the Vaupés from palm leaves or from the light pith of a tree trunk.</p>",
+        "ptbr": "<p>Caixa comprida com tampa, amarrada com cordas para poder ser pendurada. Serve para guardar e proteger objetos de grande valor espiritual e cerimonial. No início do século XX, faziam-se no Uaupés caixas compridas com folhas de palmeira ou com o miolo leve do tronco de uma árvore.</p>"
       },
       "otros_nombres": "",
       "materiales": {
@@ -100,9 +100,9 @@
       },
       "dimensiones": "",
       "pueblo": "Tukano",
-      "lugar": "Vaupés",
+      "lugar": "Colombia>Vaupés",
       "asociaciones": "",
-      "bibliografia": "",
+      "bibliografia": "Koch-Grünberg, T. (1909). Zwei Jahre unter den Indianern, tomo I. Stuttgart: Strecker & Schröder, p. 296.",
       "model": "https://cauchoyselva.github.io/wauro-assets/models/SM_CajaSagrada.glb",
       "thumb": "https://cauchoyselva.github.io/wauro-assets/thumbs/T_CajaSagrada.png",
       "media": [],
@@ -447,25 +447,25 @@
       "provenance": "reconstruccion",
       "name": {
         "es": "Codera de semillas",
-        "en": "Seed elbow pad",
-        "ptbr": "Cotoveleira de sementes"
+        "en": "Seed armband",
+        "ptbr": "Braçadeira de sementes"
       },
       "desc": {
-        "es": "<p>Es un brazalete que va arriba de la articulación del codo. Consiste de semillas negras brillantes, atravesadas por un hilo de fibra natural.</p>",
-        "en": "<p>It's a bracelet that goes above the elbow joint. It consists of shiny black seeds, strung on a natural fiber thread.</p>",
-        "ptbr": "<p>É uma pulseira que se usa acima da articulação do cotovelo. É composta por sementes pretas brilhantes, enfiadas em um fio de fibra natural.</p>"
+        "es": "<p>Brazalete que se lleva arriba del codo, hecho de semillas negras y brillantes ensartadas en un hilo de fibra natural. A comienzos del siglo XX, los hombres del Apaporis y del Tiquié llevaban brazaletes parecidos, hechos con semillas de la palma tucumã y otros frutos.</p>",
+        "en": "<p>An armband worn above the elbow, made of shiny black seeds strung on a natural fiber thread. In the early twentieth century, men of the Apaporis and Tiquié rivers wore similar bands made with seeds of the tucumã palm and other fruits.</p>",
+        "ptbr": "<p>Braçadeira usada acima do cotovelo, feita de sementes pretas e brilhantes enfiadas em um fio de fibra natural. No início do século XX, os homens do Apaporis e do Tiquié usavam braçadeiras parecidas, feitas com sementes da palmeira tucumã e outros frutos.</p>"
       },
       "otros_nombres": "",
       "materiales": {
-        "es": "Semillas de XX, hilo de fibra natural",
-        "en": "XX seeds, natural fiber yarn",
-        "ptbr": "Sementes XX, fio de fibra natural"
+        "es": "Semillas negras, Hilo de fibra natural",
+        "en": "Black seeds, Natural fiber thread",
+        "ptbr": "Sementes pretas, Fio de fibra natural"
       },
-      "dimensiones": "10 x 10 x 2",
+      "dimensiones": "10 x 10 x 2 cm",
       "pueblo": "Barasano",
       "lugar": "Colombia>Vaupés>Río Pirá-Paraná",
       "asociaciones": "",
-      "bibliografia": "",
+      "bibliografia": "Koch-Grünberg, T. (1910). Zwei Jahre unter den Indianern, tomo II. Stuttgart: Strecker & Schröder, p. 282.",
       "model": "https://cauchoyselva.github.io/wauro-assets/models/SM_BrazaleteCodo.glb",
       "thumb": "https://cauchoyselva.github.io/wauro-assets/thumbs/T_BrazaleteCodo.png",
       "media": [
@@ -473,8 +473,8 @@
           "type": "image",
           "caption": {
             "es": "Codera de semillas",
-            "en": "Seed elbow pad",
-            "ptbr": "Cotoveleira de sementes"
+            "en": "Seed armband",
+            "ptbr": "Braçadeira de sementes"
           },
           "source": "Colección Etnográfica ICANH",
           "src": "https://cauchoyselva.github.io/wauro-assets/media/Brazalete_codo_1.jpg"
@@ -482,9 +482,9 @@
         {
           "type": "image",
           "caption": {
-            "es": "Barasano con codera de semillas",
-            "en": "Indigenous man from Barasano collecting coca leaves with a bracelet",
-            "ptbr": "Homem indígena de Barasano colhendo folhas de coca com uma pulseira"
+            "es": "Hombre barasano con codera de semillas recogiendo hojas de coca",
+            "en": "Barasano man wearing a seed armband, picking coca leaves",
+            "ptbr": "Homem barasano com braçadeira de sementes colhendo folhas de coca"
           },
           "source": "Colección Fotográfica Brian Moser",
           "src": "https://cauchoyselva.github.io/wauro-assets/media/Brazalete_codo_2.png"
@@ -505,15 +505,15 @@
         "ptbr": "Colar de Conchas Cônicas"
       },
       "desc": {
-        "es": "<p>Collar hecho de cochas de XXX, perforadas y unidas con hilo de fibra natural a una trenza de fibra natural</p>",
-        "en": "<p>Necklace made of XXX shells, perforated and joined with natural fiber thread to a natural fiber braid</p>",
-        "ptbr": "<p>Colar feito de conchas XXX, perfuradas e unidas com fio de fibra natural a uma trança de fibra natural.</p>"
+        "es": "<p>Collar hecho de conchas cónicas, perforadas y unidas con hilo de fibra natural a una trenza de fibra natural.</p>",
+        "en": "<p>Necklace made of conical shells, pierced and joined with natural fiber thread to a natural fiber braid.</p>",
+        "ptbr": "<p>Colar feito de conchas cônicas, perfuradas e unidas com fio de fibra natural a uma trança de fibra natural.</p>"
       },
       "otros_nombres": "",
       "materiales": {
-        "es": "Concha de XXX, Hilo de fibra natural, Trenza de fibra natural",
-        "en": "Shell of XXX, Natural fiber thread, Natural fiber braid",
-        "ptbr": "Concha de XXX, fio de fibra natural, trança de fibra natural"
+        "es": "Concha, Hilo de fibra natural, Trenza de fibra natural",
+        "en": "Shell, Natural fiber thread, Natural fiber braid",
+        "ptbr": "Concha, Fio de fibra natural, Trança de fibra natural"
       },
       "dimensiones": "",
       "pueblo": "Tukano, Desano",
@@ -527,7 +527,7 @@
           "type": "image",
           "caption": {
             "es": "Moisés Guerrero con Collares",
-            "en": "Moses Guerrero with Necklaces",
+            "en": "Moisés Guerrero with necklaces",
             "ptbr": "Moisés Guerrero com colares"
           },
           "source": "Andrés Amaya Nasser",
@@ -546,18 +546,18 @@
       "name": {
         "es": "Collar de Conchas Planas",
         "en": "Flat Shell Necklace",
-        "ptbr": "Colar de concha plana"
+        "ptbr": "Colar de Conchas Planas"
       },
       "desc": {
-        "es": "<p>Collar hecho de concha de XXX, perforadas y amarradas mediante un hilo a una trenza de fibra natural</p>",
-        "en": "<p>Necklace made of XXX shell, perforated and tied with thread to a natural fiber braid</p>",
-        "ptbr": "<p>Colar feito de concha XXX, perfurada e amarrada com fio a uma trança de fibra natural.</p>"
+        "es": "<p>Collar hecho de conchas planas, perforadas y amarradas con un hilo a una trenza de fibra natural.</p>",
+        "en": "<p>Necklace made of flat shells, pierced and tied with thread to a natural fiber braid.</p>",
+        "ptbr": "<p>Colar feito de conchas planas, perfuradas e amarradas com fio a uma trança de fibra natural.</p>"
       },
       "otros_nombres": "",
       "materiales": {
-        "es": "Concha de XXX, Hilo de fibra natural, Trenza de fibra natural",
-        "en": "Shell of XXX, Natural fiber thread, Natural fiber braid",
-        "ptbr": "Concha de XXX, fio de fibra natural, trança de fibra natural"
+        "es": "Concha, Hilo de fibra natural, Trenza de fibra natural",
+        "en": "Shell, Natural fiber thread, Natural fiber braid",
+        "ptbr": "Concha, Fio de fibra natural, Trança de fibra natural"
       },
       "dimensiones": "",
       "pueblo": "Tukano, Desano",
@@ -571,7 +571,7 @@
           "type": "image",
           "caption": {
             "es": "Moisés Guerrero con Collares",
-            "en": "Moses Guerrero with Necklaces",
+            "en": "Moisés Guerrero with necklaces",
             "ptbr": "Moisés Guerrero com colares"
           },
           "source": "Andrés Amaya Nasser",
@@ -593,9 +593,9 @@
         "ptbr": "Colar de contas de cerâmica"
       },
       "desc": {
-        "es": "<p>Collar elaborado con pita de fibra vegetal y cuentas cilíndricas de cerámica blanca, roja, café y ocre</p>",
-        "en": "<p>Necklace made with pita fiber and cylindrical ceramic beads in white, red, brown and ochre</p>",
-        "ptbr": "<p>Colar feito com fibra de pita e contas cilíndricas de cerâmica nas cores branca, vermelha, marrom e ocre.</p>"
+        "es": "<p>Collar hecho con un cordel de fibra vegetal y cuentas cilíndricas de cerámica blanca, roja, café y ocre.</p>",
+        "en": "<p>Necklace made with a plant fiber cord and cylindrical ceramic beads in white, red, brown and ochre.</p>",
+        "ptbr": "<p>Colar feito com um cordão de fibra vegetal e contas cilíndricas de cerâmica nas cores branca, vermelha, marrom e ocre.</p>"
       },
       "otros_nombres": "",
       "materiales": {
@@ -644,12 +644,12 @@
       "name": {
         "es": "Collar de costillas de culebra",
         "en": "Snake rib necklace",
-        "ptbr": "colar de costela de cobra"
+        "ptbr": "Colar de costela de cobra"
       },
       "desc": {
-        "es": "<p>Collar de costillas de culebra talladas, perforadas y amarradas con un hilo de fibra natural</p>",
-        "en": "<p>Necklace of carved, perforated snake ribs tied with a natural fiber thread</p>",
-        "ptbr": "<p>Colar de costelas de cobra esculpidas e perfuradas, amarradas com um fio de fibra natural.</p>"
+        "es": "<p>Collar de costillas de culebra talladas, perforadas y amarradas con un hilo de fibra natural. A comienzos del siglo XX, en el Vaupés también se hacía con costillas de culebra un adorno para la frente.</p>",
+        "en": "<p>Necklace of carved, pierced snake ribs tied with a natural fiber thread. In the early twentieth century, snake ribs were also used in the Vaupés to make an ornament for the forehead.</p>",
+        "ptbr": "<p>Colar de costelas de cobra esculpidas, perfuradas e amarradas com um fio de fibra natural. No início do século XX, no Uaupés também se fazia com costelas de cobra um enfeite para a testa.</p>"
       },
       "otros_nombres": "",
       "materiales": {
@@ -661,7 +661,7 @@
       "pueblo": "Tukano, Desano, Piratapuyo, Wanano, Tariano, Arapaso",
       "lugar": "Colombia>Vaupés>Río Vaupés",
       "asociaciones": "",
-      "bibliografia": "",
+      "bibliografia": "Koch-Grünberg, T. (1909). Zwei Jahre unter den Indianern, tomo I. Stuttgart: Strecker & Schröder, p. 307.",
       "model": "https://cauchoyselva.github.io/wauro-assets/models/SM_CollarCostillaCulebra.glb",
       "thumb": "https://cauchoyselva.github.io/wauro-assets/thumbs/T_CollarSerpiente.png",
       "media": [
@@ -701,21 +701,21 @@
         "ptbr": "Colar de Presa de Jaguar e Semente"
       },
       "desc": {
-        "es": "<p>Collar de colmillos de jaguar y de semillas de XXX perforadas y unidas por un hilo de fibra natural</p>",
-        "en": "<p>Necklace of jaguar fangs and XXX seeds, perforated and joined by a natural fiber thread</p>",
-        "ptbr": "<p>Colar de presas de jaguar e sementes XXX, perfurado e unido por um fio de fibra natural.</p>"
+        "es": "<p>Collar de colmillos de jaguar y semillas negras, perforados y unidos por un hilo de fibra natural. A comienzos del siglo XX, en el Vaupés también los niños llevaban collares de dientes de animales y semillas.</p>",
+        "en": "<p>Necklace of jaguar fangs and black seeds, pierced and joined by a natural fiber thread. In the early twentieth century, children in the Vaupés also wore necklaces of animal teeth and seeds.</p>",
+        "ptbr": "<p>Colar de presas de jaguar e sementes pretas, perfuradas e unidas por um fio de fibra natural. No início do século XX, no Uaupés as crianças também usavam colares de dentes de animais e sementes.</p>"
       },
       "otros_nombres": "",
       "materiales": {
-        "es": "Colmillos de jaguar, Semillas de XXX, Hilo de fibra natural",
-        "en": "Jaguar fangs, XXX seeds, natural fiber thread",
-        "ptbr": "Presas de jaguar, sementes XXX, fio de fibra natural"
+        "es": "Colmillos de jaguar, Semillas negras, Hilo de fibra natural",
+        "en": "Jaguar fangs, Black seeds, Natural fiber thread",
+        "ptbr": "Presas de jaguar, Sementes pretas, Fio de fibra natural"
       },
       "dimensiones": "",
       "pueblo": "Barasano, Tatuyo, Karapana",
       "lugar": "Colombia>Vaupés>Río Pirá-Paraná",
       "asociaciones": "",
-      "bibliografia": "",
+      "bibliografia": "Koch-Grünberg, T. (1909). Zwei Jahre unter den Indianern, tomo I. Stuttgart: Strecker & Schröder, p. 305.",
       "model": "https://cauchoyselva.github.io/wauro-assets/models/SM_CollarColmillosSemillas.glb",
       "thumb": "https://cauchoyselva.github.io/wauro-assets/thumbs/T_CollarColmillos.png",
       "media": [],
@@ -734,21 +734,21 @@
         "ptbr": "Colar com pingente de quartzo"
       },
       "desc": {
-        "es": "<p>Collar con pendiente cilíndrico de cuarzo blanco perforado y semillas, ensartado con hilo de fibra vegetal</p>",
-        "en": "<p>Necklace with a cylindrical pendant of perforated white quartz and seeds, strung with plant fiber thread</p>",
-        "ptbr": "<p>Colar com pingente cilíndrico de quartzo branco perfurado e sementes, com fio de fibra vegetal.</p>"
+        "es": "<p>Collar con un cilindro de cuarzo blanco perforado y semillas, ensartados en un hilo de fibra vegetal. El cilindro se labraba a golpes con otra piedra, se pulía con arena y se perforaba con una vara de palma: era un trabajo de muchos meses. A comienzos del siglo XX, casi todos los hombres de una maloca del Tiquié llevaban uno, siempre con semillas negras y brillantes.</p>",
+        "en": "<p>Necklace with a pierced cylinder of white quartz and seeds, strung on a plant fiber thread. The cylinder was shaped by striking it with another stone, polished with sand and drilled with a palm-wood rod: it took many months of work. In the early twentieth century, almost all the men of a maloca on the Tiquié river wore one, always with shiny black seeds.</p>",
+        "ptbr": "<p>Colar com um cilindro de quartzo branco perfurado e sementes, enfiados em um fio de fibra vegetal. O cilindro era lavrado a golpes com outra pedra, polido com areia e perfurado com uma vara de palmeira: era um trabalho de muitos meses. No início do século XX, quase todos os homens de uma maloca do Tiquié usavam um, sempre com sementes pretas e brilhantes.</p>"
       },
       "otros_nombres": "",
       "materiales": {
-        "es": "Cuarzo blanco, semillas XX, hilo de fibra vegetal",
-        "en": "White quartz, XX seeds, plant fiber thread",
-        "ptbr": "Quartzo branco, XX sementes, fio de fibra vegetal"
+        "es": "Cuarzo blanco, Semillas, Hilo de fibra vegetal",
+        "en": "White quartz, Seeds, Plant fiber thread",
+        "ptbr": "Quartzo branco, Sementes, Fio de fibra vegetal"
       },
-      "dimensiones": "3 CM X 37 CM X 8 CM",
+      "dimensiones": "3 x 37 x 8 cm",
       "pueblo": "Tukano, Desano, Piratapuyo, Wanano, Tariano",
       "lugar": "Colombia>Vaupés>Río Papurí; Río Vaupés",
       "asociaciones": "",
-      "bibliografia": "",
+      "bibliografia": "Koch-Grünberg, T. (1923). Zwei Jahre bei den Indianern Nordwest-Brasiliens. Stuttgart: Strecker und Schröder, pp. 205-206. Wallace, A. R. (1853). A Narrative of Travels on the Amazon and Rio Negro. Londres: Reeve, pp. 278-279.",
       "model": "https://cauchoyselva.github.io/wauro-assets/models/SM_CollarCuarzo.glb",
       "thumb": "https://cauchoyselva.github.io/wauro-assets/thumbs/T_CollarCuarzo.png",
       "media": [
@@ -788,21 +788,21 @@
         "ptbr": "Tiara de penas"
       },
       "desc": {
-        "es": "<p>Corona hecha de dos diademas planas de fibra de XXX, unidas entre sí y amarradas en la parte trasera para darle su forma redonda. En la ranura entre ambas diademas se insertan las plumas de de guacamaya roja, oropéndola y loro.</p>",
-        "en": "<p>A crown made of two flat fiber headbands, joined together and tied at the back to give it its round shape. Scarlet macaw, oriole, and parrot feathers are inserted into the groove between the headbands.</p>",
-        "ptbr": "<p>Uma coroa feita de duas faixas de fibra planas, unidas e amarradas na parte de trás para lhe dar o formato arredondado. Penas de arara-vermelha, oriole e papagaio são inseridas na ranhura entre as faixas.</p>"
+        "es": "<p>Corona hecha de dos diademas planas de fibra trenzada, unidas entre sí y amarradas atrás para darle su forma redonda. En la ranura entre las dos se insertan plumas de guacamaya roja, oropéndola y loro. A comienzos del siglo XX, en los bailes del Tiquié se llevaban coronas de plumas sobre un aro de paja trenzada.</p>",
+        "en": "<p>A crown made of two flat braided fiber bands, joined together and tied at the back to give it its round shape. Scarlet macaw, oropendola and parrot feathers are inserted into the groove between them. In the early twentieth century, feather crowns set on a ring of braided straw were worn at dances on the Tiquié river.</p>",
+        "ptbr": "<p>Coroa feita de duas faixas planas de fibra trançada, unidas entre si e amarradas atrás para lhe dar a forma redonda. Na ranhura entre as duas inserem-se penas de arara-vermelha, japu e papagaio. No início do século XX, nas danças do Tiquié usavam-se coroas de penas sobre um aro de palha trançada.</p>"
       },
       "otros_nombres": "",
       "materiales": {
-        "es": "Fibra de XXX, Plumas de Guacamaya, Plumas de Oropéndola, Plumas de Loro",
-        "en": "XXX Fiber, Macaw Feathers, Oriole Feathers, Parrot Feathers",
-        "ptbr": "Fibra XXX, Penas de Arara, Penas de Oriole, Penas de Papagaio"
+        "es": "Fibra trenzada, Plumas de Guacamaya, Plumas de Oropéndola, Plumas de Loro",
+        "en": "Braided fiber, Macaw feathers, Oropendola feathers, Parrot feathers",
+        "ptbr": "Fibra trançada, Penas de arara, Penas de japu, Penas de papagaio"
       },
       "dimensiones": "",
       "pueblo": "Todos",
       "lugar": "Colombia>Vaupés>Río Papurí; Río Vaupés",
       "asociaciones": "",
-      "bibliografia": "",
+      "bibliografia": "Koch-Grünberg, T. (1909). Zwei Jahre unter den Indianern, tomo I. Stuttgart: Strecker & Schröder, pp. 292, 351. Wallace, A. R. (1853). A Narrative of Travels on the Amazon and Rio Negro. Londres: Reeve, pp. 281-282.",
       "model": "https://cauchoyselva.github.io/wauro-assets/models/SM_CoronaDiadema.glb",
       "thumb": "https://cauchoyselva.github.io/wauro-assets/thumbs/T_Corona.png",
       "media": [],
@@ -818,12 +818,12 @@
       "name": {
         "es": "Taparrabos de tela",
         "en": "Cloth loincloth",
-        "ptbr": "tanga de tecido"
+        "ptbr": "Tanga de tecido"
       },
       "desc": {
-        "es": "<p>Taparrabos masculini de lino blanco con hilo de fibra natural para amarrar</p>",
-        "en": "<p>Men's white linen loincloth with natural fiber thread for tying</p>",
-        "ptbr": "<p>Tanga masculina de linho branco com fio de fibra natural para amarrar.</p>"
+        "es": "<p>Taparrabos masculino de lino blanco, con un hilo de fibra natural para amarrarlo. A comienzos del siglo XX, en la región se usaban taparrabos de tela europea y otros de corteza roja.</p>",
+        "en": "<p>Men's white linen loincloth, with a natural fiber thread to tie it. In the early twentieth century, loincloths of European cloth and others of red bark were worn in the region.</p>",
+        "ptbr": "<p>Tanga masculina de linho branco, com um fio de fibra natural para amarrá-la. No início do século XX, usavam-se na região tangas de tecido europeu e outras de casca de árvore vermelha.</p>"
       },
       "otros_nombres": "",
       "materiales": {
@@ -832,10 +832,10 @@
         "ptbr": "Linho, fio de fibra natural"
       },
       "dimensiones": "",
-      "pueblo": "",
+      "pueblo": "Tukano",
       "lugar": "Colombia>Vaupés",
       "asociaciones": "",
-      "bibliografia": "",
+      "bibliografia": "Koch-Grünberg, T. (1923). Zwei Jahre bei den Indianern Nordwest-Brasiliens. Stuttgart: Strecker und Schröder, pp. 34, 380.",
       "model": "https://cauchoyselva.github.io/wauro-assets/models/SM_TaparrabosTela.glb",
       "thumb": "https://cauchoyselva.github.io/wauro-assets/thumbs/T_Calzon.png",
       "media": [
@@ -843,8 +843,8 @@
           "type": "image",
           "caption": {
             "es": "Hombre tukano con taparrabo de tela I",
-            "en": "Turkano man with cloth loincloth I",
-            "ptbr": "Homem Turkano com tanga de pano I"
+            "en": "Tukano man with cloth loincloth I",
+            "ptbr": "Homem Tukano com tanga de pano I"
           },
           "source": "Koch-Grünberg, T. (1906). Indianertypen aus dem Amazonasgebiet nach eigenen Aufnahmen während seiner Reise in Brasilien. Berlin: E. Wasmuth A.-G",
           "src": "https://cauchoyselva.github.io/wauro-assets/media/Hombre_tukano_con_taparrabo_de_tela_I.png"
@@ -870,20 +870,20 @@
       "subclase": "Ceremonial",
       "provenance": "reconstruccion",
       "name": {
-        "es": "Baston de Mando con Penacho de Plumas",
+        "es": "Bastón de Mando con Penacho de Plumas",
         "en": "Staff of Command with Feather Plume",
         "ptbr": "Bastão de Comando com Pluma"
       },
       "desc": {
-        "es": "<p>Baston de Mando hecho de madera de XXX pulida. Estos bastones en forma de lanza cuentan con una terminación puntiaguda para ser clavados en el suelo y con una terminación plana cuidadosamente tallada y pintada con diseños chamánicos. Hacia la terminación puntiaguda cuentan con una abertura con semillas adentro que funciona en forma de maraca. En ceremonias especiales, a estos bastones se les inserta un penacho de plumas que consiste en una red de fibra natural amarrada a una circunferencia de madera de la cual cuelgan plumas de guacamaya, oropéndola y águila</p>",
-        "en": "<p>Staff of Command made of polished XXX wood. These spear-shaped staffs have a pointed end for planting in the ground and a flat end carefully carved and painted with shamanic designs. Near the pointed end, there is an opening filled with seeds that function as a maraca. In special ceremonies, these staffs are adorned with a feather headdress consisting of a net of natural fibers tied to a wooden frame from which macaw, oropendola, and eagle feathers hang.</p>",
-        "ptbr": "<p>Bastão de Comando feito de madeira polida XXX. Estes bastões em forma de lança possuem uma ponta afiada para serem fincados no solo e uma extremidade plana cuidadosamente esculpida e pintada com desenhos xamânicos. Próximo à ponta afiada, há uma abertura preenchida com sementes que funcionam como um chocalho. Em cerimônias especiais, estes bastões são adornados com um cocar de penas composto por uma rede de fibras naturais amarrada a uma estrutura de madeira da qual pendem penas de arara, oropendola e águia.</p>"
+        "es": "<p>Bastón de Mando hecho de madera pulida. Estos bastones en forma de lanza cuentan con una terminación puntiaguda para ser clavados en el suelo y con una terminación plana cuidadosamente tallada y pintada con diseños chamánicos. Hacia la terminación puntiaguda cuentan con una abertura con semillas adentro que funciona en forma de maraca. En ceremonias especiales, a estos bastones se les inserta un penacho de plumas que consiste en una red de fibra natural amarrada a una circunferencia de madera de la cual cuelgan plumas de guacamaya, oropéndola y águila.</p>",
+        "en": "<p>Staff of Command made of polished wood. These spear-shaped staffs have a pointed end for planting in the ground and a flat end carefully carved and painted with shamanic designs. Near the pointed end there is an opening with seeds inside that works as a maraca. In special ceremonies, a feather plume is added to these staffs: a net of natural fiber tied to a wooden ring, from which macaw, oropendola and eagle feathers hang.</p>",
+        "ptbr": "<p>Bastão de Comando feito de madeira polida. Estes bastões em forma de lança possuem uma ponta afiada para serem fincados no solo e uma extremidade plana cuidadosamente esculpida e pintada com desenhos xamânicos. Próximo à ponta afiada há uma abertura com sementes dentro que funciona como um chocalho. Em cerimônias especiais, acrescenta-se a estes bastões um penacho de penas: uma rede de fibra natural amarrada a um aro de madeira, do qual pendem penas de arara, japu e águia.</p>"
       },
       "otros_nombres": "Yaigʉ",
       "materiales": {
-        "es": "Madera de XXX, Plumas de Guacamaya, Plumas de Oropéndola, Plumas de Águila",
-        "en": "XXX wood, Macaw feathers, Oropendola feathers, Eagle feathers",
-        "ptbr": "Madeira XXX, penas de arara, penas de oropendola, penas de águia"
+        "es": "Madera, Plumas de Guacamaya, Plumas de Oropéndola, Plumas de Águila",
+        "en": "Wood, Macaw feathers, Oropendola feathers, Eagle feathers",
+        "ptbr": "Madeira, Penas de arara, Penas de japu, Penas de águia"
       },
       "dimensiones": "",
       "pueblo": "Todos",
@@ -898,7 +898,7 @@
           "caption": {
             "es": "Bastón Makuna",
             "en": "Makuna staff",
-            "ptbr": "Equipe Makuna"
+            "ptbr": "Bastão Makuna"
           },
           "source": "Colección Etnográfica ICANH",
           "src": "https://cauchoyselva.github.io/wauro-assets/media/baston-kurubeti-makuna-e-90-iv-42.webp"
@@ -929,7 +929,7 @@
         "en": "",
         "ptbr": ""
       },
-      "dimensiones": "1,90m",
+      "dimensiones": "1,90 m",
       "pueblo": "Tukano",
       "lugar": "Colombia>Vaupés>Río Papurí",
       "asociaciones": "",
@@ -953,14 +953,14 @@
       },
       "desc": {
         "es": "<p>El salacot o casco de médula era un casco ligero y rígido, elaborado tradicionalmente con médula de shola, un material vegetal blando y poroso, y recubierto de tela. Desarrollado a partir de sombreros utilizados en el sur y sudeste asiático, fue adoptado por militares, administradores coloniales, exploradores y viajeros europeos durante los siglos XIX y XX. Diseñado para proteger la cabeza y el rostro del sol intenso y el calor, llegó a estar estrechamente asociado con la presencia colonial europea en las regiones tropicales, donde también funcionó como un distintivo visual de la autoridad colonial.</p>",
-        "en": "<p>The pith helmet, was a lightweight, rigid helmet traditionally made from the pith of the shola plant, a soft, porous plant material, and covered with fabric. Developed from hats used in South and Southeast Asia, it was adopted by European soldiers, colonial administrators, explorers, and travelers during the 19th and 20th centuries. Designed to protect the head and face from the intense sun and heat, it became closely associated with the European colonial presence in tropical regions, where it also served as a visual symbol of colonial authority.</p>",
-        "ptbr": "<p>O capacete de cortiça, ou capacete colonial, era um capacete leve e rígido, tradicionalmente feito da medula da planta shola, um material vegetal macio e poroso, e coberto com tecido. Desenvolvido a partir de chapéus usados ​​no Sul e Sudeste Asiático, foi adotado por soldados, administradores coloniais, exploradores e viajantes europeus durante os séculos XIX e XX. Projetado para proteger a cabeça e o rosto do sol e do calor intensos, tornou-se intimamente associado à presença colonial europeia em regiões tropicais, onde também serviu como um símbolo visual da autoridade colonial.</p>"
+        "en": "<p>The pith helmet was a lightweight, rigid helmet traditionally made from the pith of the shola plant, a soft, porous plant material, and covered with fabric. Developed from hats used in South and Southeast Asia, it was adopted by European soldiers, colonial administrators, explorers, and travelers during the 19th and 20th centuries. Designed to protect the head and face from the intense sun and heat, it became closely associated with the European colonial presence in tropical regions, where it also served as a visual symbol of colonial authority.</p>",
+        "ptbr": "<p>O salacot, ou capacete colonial, era um capacete leve e rígido, tradicionalmente feito da medula da planta shola, um material vegetal macio e poroso, e coberto com tecido. Desenvolvido a partir de chapéus usados no Sul e Sudeste Asiático, foi adotado por soldados, administradores coloniais, exploradores e viajantes europeus durante os séculos XIX e XX. Projetado para proteger a cabeça e o rosto do sol e do calor intensos, tornou-se intimamente associado à presença colonial europeia em regiões tropicais, onde também serviu como um símbolo visual da autoridade colonial.</p>"
       },
       "otros_nombres": "Casco Colonial",
       "materiales": {
-        "es": "Shola, Tela de XXX, Metal",
-        "en": "Shola, XXX Fabric, Metal",
-        "ptbr": "Shola, Tecido XXX, Metal"
+        "es": "Médula de shola, Tela, Metal",
+        "en": "Shola pith, Fabric, Metal",
+        "ptbr": "Medula de shola, Tecido, Metal"
       },
       "dimensiones": "",
       "pueblo": "Inglés",
@@ -973,9 +973,9 @@
         {
           "type": "image",
           "caption": {
-            "es": "Salacot del Servicio Exterior Británico",
-            "en": "British Foreign Service pith helmet",
-            "ptbr": "capacete colonial do Serviço Diplomático Britânico"
+            "es": "Salacot británico para servicio en el exterior",
+            "en": "British foreign service pith helmet",
+            "ptbr": "Capacete colonial britânico para serviço no exterior"
           },
           "source": "",
           "src": "https://cauchoyselva.github.io/wauro-assets/media/Pith_Helmet_I.jpg"
@@ -983,9 +983,9 @@
         {
           "type": "image",
           "caption": {
-            "es": "Salacot del Servicio Exterior Británico",
-            "en": "British Foreign Service pith helmet",
-            "ptbr": "capacete colonial do Serviço Diplomático Britânico"
+            "es": "Salacot británico para servicio en el exterior",
+            "en": "British foreign service pith helmet",
+            "ptbr": "Capacete colonial britânico para serviço no exterior"
           },
           "source": "",
           "src": "https://cauchoyselva.github.io/wauro-assets/media/Pith_Helmet_II.jpg"
@@ -1003,24 +1003,24 @@
       "name": {
         "es": "Taparrabos de fibra",
         "en": "Fiber loincloth",
-        "ptbr": "tanga de fibra"
+        "ptbr": "Tanga de fibra"
       },
       "desc": {
-        "es": "<p>Taparrabos masculino hecho con varias hebras de fibra natural amarrados a un hilo conductor de fibra natural</p>",
-        "en": "<p>Men's loincloth made with several strands of natural fiber tied to a conductive thread of natural fiber</p>",
-        "ptbr": "<p>Tanga masculina feita com vários fios de fibra natural amarrados a um fio condutor de fibra natural.</p>"
+        "es": "<p>Taparrabos masculino hecho con varias hebras de fibra natural amarradas a un hilo guía, también de fibra natural. A comienzos del siglo XX, los hombres del bajo Apaporis llevaban uno largo, de tiras delgadas de corteza, que colgaba de un cordón en la cintura.</p>",
+        "en": "<p>Men's loincloth made with several strands of natural fiber tied to a main cord, also of natural fiber. In the early twentieth century, men of the lower Apaporis wore a long one made of thin strips of bark, hanging from a cord at the waist.</p>",
+        "ptbr": "<p>Tanga masculina feita com vários fios de fibra natural amarrados a um cordão principal, também de fibra natural. No início do século XX, os homens do baixo Apaporis usavam uma comprida, de tiras finas de casca de árvore, que pendia de um cordão na cintura.</p>"
       },
       "otros_nombres": "",
       "materiales": {
-        "es": "",
-        "en": "",
-        "ptbr": ""
+        "es": "Fibra natural",
+        "en": "Natural fiber",
+        "ptbr": "Fibra natural"
       },
       "dimensiones": "",
       "pueblo": "Makuna",
       "lugar": "Colombia>Vaupés>Río Apaporis",
       "asociaciones": "",
-      "bibliografia": "",
+      "bibliografia": "Koch-Grünberg, T. (1910). Zwei Jahre unter den Indianern, tomo II. Stuttgart: Strecker & Schröder, p. 282.",
       "model": "https://cauchoyselva.github.io/wauro-assets/models/SM_TaparrabosFibra.glb",
       "thumb": "https://cauchoyselva.github.io/wauro-assets/thumbs/T_CalzonTucu.png",
       "media": [
@@ -1060,9 +1060,9 @@
         "ptbr": "Insígnias militares britânicas"
       },
       "desc": {
-        "es": "<p>Las **insignias militares británicas** eran emblemas utilizados en los uniformes, gorras y otros elementos de la indumentaria militar para identificar a los regimientos, cuerpos y rangos dentro de las fuerzas armadas del Imperio británico. Elaboradas habitualmente en metal, tela o bordado, incorporaban escudos, coronas, animales, símbolos heráldicos y otros motivos vinculados a cada unidad. Durante el periodo colonial, estas insignias no solo cumplían una función práctica de identificación, sino que también constituían símbolos visibles de la organización, jerarquía y autoridad militar británica en los territorios bajo dominio imperial.</p>",
+        "es": "<p>Las insignias militares británicas eran emblemas utilizados en los uniformes, gorras y otros elementos de la indumentaria militar para identificar a los regimientos, cuerpos y rangos dentro de las fuerzas armadas del Imperio británico. Elaboradas habitualmente en metal, tela o bordado, incorporaban escudos, coronas, animales, símbolos heráldicos y otros motivos vinculados a cada unidad. Durante el periodo colonial, estas insignias no solo cumplían una función práctica de identificación, sino que también constituían símbolos visibles de la organización, jerarquía y autoridad militar británica en los territorios bajo dominio imperial.</p>",
         "en": "<p>British military insignia were emblems worn on uniforms, caps, and other items of military dress to identify regiments, corps, and ranks within the armed forces of the British Empire. Typically made of metal, fabric, or embroidery, they incorporated shields, crowns, animals, heraldic symbols, and other motifs associated with each unit. During the colonial period, these insignia not only served a practical function of identification but also constituted visible symbols of British military organization, hierarchy, and authority in territories under imperial rule.</p>",
-        "ptbr": "<p>As insígnias militares britânicas eram emblemas usados ​​em uniformes, bonés e outras peças de vestuário militar para identificar regimentos, corpos e patentes dentro das forças armadas do Império Britânico. Normalmente feitas de metal, tecido ou bordado, incorporavam escudos, coroas, animais, símbolos heráldicos e outros motivos associados a cada unidade. Durante o período colonial, essas insígnias não apenas serviam a uma função prática de identificação, mas também constituíam símbolos visíveis da organização militar britânica, da hierarquia e da autoridade nos territórios sob domínio imperial.</p>"
+        "ptbr": "<p>As insígnias militares britânicas eram emblemas usados em uniformes, bonés e outras peças de vestuário militar para identificar regimentos, corpos e patentes dentro das forças armadas do Império Britânico. Normalmente feitas de metal, tecido ou bordado, incorporavam escudos, coroas, animais, símbolos heráldicos e outros motivos associados a cada unidade. Durante o período colonial, essas insígnias não apenas serviam a uma função prática de identificação, mas também constituíam símbolos visíveis da organização militar britânica, da hierarquia e da autoridade nos territórios sob domínio imperial.</p>"
       },
       "otros_nombres": "",
       "materiales": {
