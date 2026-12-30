@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-29T21:18:06.477Z",
-  "count": 27,
+  "generated": "2026-12-30T17:01:06.176Z",
+  "count": 28,
   "categories": [
     "estructuras",
     "artefactos",
@@ -940,9 +940,9 @@
         "ptbr": "Tiara de penas"
       },
       "desc": {
-        "es": "<p>Corona hecha de dos diademas planas de fibra trenzada, unidas entre sí y amarradas atrás para darle su forma redonda. En la ranura entre las dos se insertan plumas de guacamaya roja, oropéndola y loro. A comienzos del siglo XX, en los bailes del Tiquié se llevaban coronas de plumas sobre un aro de paja trenzada.</p>",
-        "en": "<p>A crown made of two flat braided fiber bands, joined together and tied at the back to give it its round shape. Scarlet macaw, oropendola and parrot feathers are inserted into the groove between them. In the early twentieth century, feather crowns set on a ring of braided straw were worn at dances on the Tiquié river.</p>",
-        "ptbr": "<p>Coroa feita de duas faixas planas de fibra trançada, unidas entre si e amarradas atrás para lhe dar a forma redonda. Na ranhura entre as duas inserem-se penas de arara-vermelha, japu e papagaio. No início do século XX, nas danças do Tiquié usavam-se coroas de penas sobre um aro de palha trançada.</p>"
+        "es": "<p>Corona hecha de dos diademas planas de fibra trenzada, unidas entre sí y amarradas atrás para darle su forma redonda. En la ranura entre las dos se insertan plumas de guacamaya roja, oropéndola y loro. A comienzos del siglo XX, en los bailes del Tiquié se llevaban coronas de plumas sobre un aro de paja trenzada. En el alto Tiquié, coronas de este tipo las llevan los más jóvenes o se usan en fiestas más sencillas.</p>",
+        "en": "<p>A crown made of two flat braided fiber bands, joined together and tied at the back to give it its round shape. Scarlet macaw, oropendola and parrot feathers are inserted into the groove between them. In the early twentieth century, feather crowns set on a ring of braided straw were worn at dances on the Tiquié river. On the upper Tiquié, crowns of this kind are worn by younger people or at simpler feasts.</p>",
+        "ptbr": "<p>Coroa feita de duas faixas planas de fibra trançada, unidas entre si e amarradas atrás para lhe dar a forma redonda. Na ranhura entre as duas inserem-se penas de arara-vermelha, japu e papagaio. No início do século XX, nas danças do Tiquié usavam-se coroas de penas sobre um aro de palha trançada. No alto Tiquié, coroas deste tipo são usadas pelos mais jovens ou em festas mais simples.</p>"
       },
       "otros_nombres": "",
       "materiales": {
@@ -954,9 +954,9 @@
       "pueblo": "Todos",
       "lugar": "Colombia>Vaupés>Río Papurí; Río Vaupés",
       "asociaciones": "",
-      "bibliografia": "Koch-Grünberg, T. (1909). Zwei Jahre unter den Indianern, tomo I. Stuttgart: Strecker & Schröder, pp. 292, 351. Wallace, A. R. (1853). A Narrative of Travels on the Amazon and Rio Negro. Londres: Reeve, pp. 281-282.",
+      "bibliografia": "Koch-Grünberg, T. (1909). Zwei Jahre unter den Indianern, tomo I. Stuttgart: Strecker & Schröder, pp. 292, 351. Wallace, A. R. (1853). A Narrative of Travels on the Amazon and Rio Negro. Londres: Reeve, pp. 281-282. Martins, L. et al. (2021). A Maloca entre Artefatos e Plantas. São Paulo: ISA, p. 42.",
       "model": "https://cauchoyselva.github.io/wauro-assets/models/SM_CoronaDiadema.glb",
-      "thumb": "https://cauchoyselva.github.io/wauro-assets/thumbs/T_Corona.png",
+      "thumb": "https://cauchoyselva.github.io/wauro-assets/thumbs/T_CoronaDiadema.png",
       "media": [
         {
           "type": "image",
@@ -1241,6 +1241,60 @@
       "model": "https://cauchoyselva.github.io/wauro-assets/models/SM_InsigniasMilitaresBritanicas.glb",
       "thumb": "https://cauchoyselva.github.io/wauro-assets/thumbs/T_MedallasCauchero.png",
       "media": [],
+      "umbral": false
+    },
+    {
+      "id": "corona-baile",
+      "catalog": "WA.VA.B.0027",
+      "category": "artefactos",
+      "clase": "Indígena",
+      "subclase": "Ceremonial",
+      "provenance": "reconstruccion",
+      "name": {
+        "es": "Corona de baile con penacho",
+        "en": "Dance crown with plume",
+        "ptbr": "Coroa de dança com pluma"
+      },
+      "desc": {
+        "es": "<p>Adorno de cabeza que los hombres llevan en los bailes rituales. En la frente va una banda de plumas amarillas y rojas de guacamaya con un borde de plumón blanco, que se amarra en la nuca. Detrás se levantan un penacho de plumas finas de garza, una pluma roja de cola de guacamaya y una varilla delgada cubierta de plumón. Un tallo de hoja de plátano y cordones de pelo de mono y de perezoso prolongan el adorno por la espalda. Se arma con varias piezas sueltas y la lleva el grupo principal de danzantes.</p>",
+        "en": "<p>A headdress worn by men in ritual dances. A band of yellow and red macaw feathers with a white down border adorns the forehead and is tied at the nape of the neck. Behind it rises a plume of fine heron feathers, a red macaw tail feather, and a thin down-covered rod. A banana leaf stem and strands of monkey and sloth fur extend the headdress down the back. It is assembled from several separate pieces and is worn by the main group of dancers.</p>",
+        "ptbr": "<p>Um cocar usado por homens em danças rituais. Uma faixa de penas de arara amarelas e vermelhas com uma borda branca adorna a testa e é amarrada na nuca. Atrás dela, ergue-se um penacho de finas penas de garça, uma pena vermelha da cauda de uma arara e uma haste fina coberta de penugem. Um caule de folha de bananeira e fios de pelo de macaco e preguiça estendem o cocar pelas costas. É montado a partir de várias peças separadas e usado pelo grupo principal de dançarinos.</p>"
+      },
+      "otros_nombres": "",
+      "materiales": {
+        "es": "Plumas de guacamaya, Plumas de garza, Plumón blanco, Fibra de cumare, Tallo de hoja de plátano, Pelo de mono, Pelo de perezoso",
+        "en": "Macaw feathers, Heron feathers, White down, Cumare fiber, Banana leaf stem, Monkey hair, Sloth hair",
+        "ptbr": "Penas de arara, penas de garça, penugem branca, fibra de cumarê, caule de folha de bananeira, pelo de macaco, pelo de preguiça"
+      },
+      "dimensiones": "",
+      "pueblo": "Tukano, Tuyuca, Bará, Barasano",
+      "lugar": "Colombia>Vaupés",
+      "asociaciones": "WA.VA.B.0021",
+      "bibliografia": "Koch-Grünberg, T. (1909). Zwei Jahre unter den Indianern, tomo I. Stuttgart: Strecker & Schröder, pp. 283, 325. Koch-Grünberg, T. (1923). Zwei Jahre bei den Indianern Nordwest-Brasiliens. Stuttgart: Strecker und Schröder, pp. 185, 189-190, 204-205. Hugh-Jones, S. (2014). Caixa de Pandora: estilo alto-rio-negrino. R@U, 6(1), pp. 162-163. Hugh-Jones, S. (2017). Body Tubes and Synaesthesia. Mundo Amazónico, 8(1), pp. 32-33, 55-56. Martins, L. et al. (2021). A Maloca entre Artefatos e Plantas. São Paulo: ISA, pp. 36-38.",
+      "model": "https://cauchoyselva.github.io/wauro-assets/models/SM_CoronaBaile.glb",
+      "thumb": "https://cauchoyselva.github.io/wauro-assets/thumbs/T_CoronaBaile.png",
+      "media": [
+        {
+          "type": "image",
+          "caption": {
+            "es": "Banda frontal de plumas, por delante y por detrás, río Tiquié",
+            "en": "Feather headband, front and back, Tiquié river",
+            "ptbr": "Faixa frontal de penas, frente e verso, rio Tiquié"
+          },
+          "source": "Koch-Grünberg, T. (1909). Zwei Jahre unter den Indianern, tomo I. Stuttgart: Strecker & Schröder, p. 283.",
+          "src": "https://cauchoyselva.github.io/wauro-assets/media/KG1909_banda_plumas.jpg"
+        },
+        {
+          "type": "image",
+          "caption": {
+            "es": "Varitas de plumas que se clavan detrás del adorno de cabeza, río Tiquié",
+            "en": "Feather sticks set upright at the back of the headdress, Tiquié river",
+            "ptbr": "Varetas de penas fincadas atrás do adorno de cabeça, rio Tiquié"
+          },
+          "source": "Koch-Grünberg, T. (1909). Zwei Jahre unter den Indianern, tomo I. Stuttgart: Strecker & Schröder, p. 325.",
+          "src": "https://cauchoyselva.github.io/wauro-assets/media/KG1909_varitas_plumas.jpg"
+        }
+      ],
       "umbral": false
     }
   ]
